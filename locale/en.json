@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Space cleaner",
+    "description": "Delete sessions together with their on-disk logs, and delete workspace files, to reclaim disk space."
+  }
+}

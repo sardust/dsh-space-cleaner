@@ -1,0 +1,50 @@
+{
+  "name": "dsh-space-cleaner",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Reclaim disk space in DeepSeek Harness: delete stored Sessions together with their on-disk logs, caches and rewind snapshots, and delete files inside a workspace.",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "cordis",
+    "plugin",
+    "cleanup",
+    "disk-space"
+  ],
+  "license": "MIT",
+  "author": "sardust",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sardust/dsh-space-cleaner.git"
+  },
+  "homepage": "https://github.com/sardust/dsh-space-cleaner#readme",
+  "bugs": {
+    "url": "https://github.com/sardust/dsh-space-cleaner/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/en.json",
+    "locale/zh.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  }
+}
