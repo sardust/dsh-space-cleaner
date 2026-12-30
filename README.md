@@ -2,7 +2,7 @@
 
 Delete what DeepSeek Harness keeps on disk — stored Sessions *and* workspace files — from one settings page.
 
-[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![license: MITNC-1.1](https://img.shields.io/badge/license-MITNC--1.1-red.svg)](LICENSE)
 [![version](https://img.shields.io/badge/version-0.1.0-informational.svg)](https://github.com/sardust/dsh-space-cleaner/releases/tag/v0.1.0)
 
 ## Why
@@ -119,4 +119,4 @@ DSH 的「归档」只是隐藏，会话日志、派生缓存和回滚快照仍�
 
 ## License
 
-[MIT](LICENSE) © 2026 sardust
+[MITNC-1.1](LICENSE) © 2026 sardust
